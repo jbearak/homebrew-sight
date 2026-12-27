@@ -8,8 +8,8 @@
 class Sight < Formula
   desc "Static analyzer and language server for Stata"
   homepage "https://github.com/jbearak/sight"
-  url "https://github.com/jbearak/sight/releases/download/v0.18.3/sight-darwin-arm64?version=0.18.3"
-  sha256 "9151ad46e828d90f679c42c82597be70176d93e3a0bdb8228ea8fd90cc8f7726"
+  url "https://github.com/jbearak/sight/releases/download/v0.20.0/sight-darwin-arm64?version=0.20.0"
+  sha256 "3c39a606b66f26149024fb13bc30f09d3c253a4848ff0d46e2b4036e9fcfaa9b"
   license "GPL-3.0-or-later"
 
   # Drives `brew livecheck` / `brew bump` off the upstream GitHub releases.
